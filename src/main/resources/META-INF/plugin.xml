@@ -1,7 +1,7 @@
 <idea-plugin>
     <id>dev.hwdef.ardupilot</id>
     <name>ArduPilot Hardware Definitions</name>
-    <version>0.1.0</version>
+    <version>0.1.1</version>
     <vendor>ArduPilot Hwdef Plugin</vendor>
     <description>Syntax highlighting and line comments for ArduPilot hardware definition files.</description>
     <idea-version since-build="262"/>

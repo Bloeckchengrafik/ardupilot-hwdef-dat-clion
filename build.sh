@@ -25,6 +25,6 @@ mapfile -d '' -t sources < <(find src/main/java -name '*.java' -print0)
 "$jar_bin" --create --file "$workdir/ardupilot-hwdef/lib/ardupilot-hwdef.jar" \
     -C "$workdir/classes" . -C src/main/resources .
 
-output="$PWD/build/distributions/ardupilot-hwdef-0.1.0.zip"
+output="$PWD/build/distributions/ardupilot-hwdef-0.1.1.zip"
 "$jar_bin" --create --no-manifest --file "$output" -C "$workdir" ardupilot-hwdef
 printf '%s\n' "$output"
