@@ -1,0 +1,17 @@
+<idea-plugin>
+    <id>dev.hwdef.ardupilot</id>
+    <name>ArduPilot Hardware Definitions</name>
+    <version>0.1.0</version>
+    <vendor>ArduPilot Hwdef Plugin</vendor>
+    <description>Syntax highlighting and line comments for ArduPilot hardware definition files.</description>
+    <idea-version since-build="262"/>
+    <depends>com.intellij.modules.platform</depends>
+    <extensions defaultExtensionNs="com.intellij">
+        <fileType name="ArduPilot Hwdef" language="ArduPilotHwdef"
+                  implementationClass="dev.hwdef.HwdefFileType" fieldName="INSTANCE"
+                  fileNames="hwdef.dat" patterns="hwdef-*.dat"/>
+        <lang.syntaxHighlighterFactory language="ArduPilotHwdef" implementationClass="dev.hwdef.HwdefHighlighter"/>
+        <lang.parserDefinition language="ArduPilotHwdef" implementationClass="dev.hwdef.HwdefParserDefinition"/>
+        <lang.commenter language="ArduPilotHwdef" implementationClass="dev.hwdef.HwdefCommenter"/>
+    </extensions>
+</idea-plugin>
